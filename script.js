@@ -92,8 +92,28 @@ document.addEventListener('DOMContentLoaded', () => {
       closing: 'Always yours,',
       signature: 'James'
     },
+    {
+      month: '2026-12',
+      title: 'December 2026',
+      greeting: 'To the love of my life,',
+      paragraphs: [
+        'Merry Christmas, hon! And happy new year too, babe. :)',
+        'I wanted to write you something for December because this month feels different from the others. The year is almost over, and when I look back on it, you genuinely have been one of the best parts of my year. So I just want to sit here for a minute and tell you everything I\'ve been feeling.',
+        'First, thank you for being so patient with me. I know I\'m not always easy. When I\'m tired or stressed or easily irritated, I can be a lot, and you still put up with it (usually). A lot of people would\'ve gotten fed up, but you didn\'t, and I really appreciate that about you babe. I notice that, even when I don\'t say it enough, and I\'m so grateful for how kind you\'ve been.',
+        'Pero I\'ll be honest, hon, I think you know din naman na you\'ve also been a lot to handle with your attitude sometimes. But what I really appreciate is how you\'ve started owning up to it and knowing when to say you were wrong. And in turn, I\'ve learned when to back down and say I was wrong too. It was a hell of a hurdle to climb, but I\'m really glad we made it out just fine, and better too.',
+        'I\'m also proud of how you\'ve been learning not to let your insecurities take over. I know those thoughts can get loud, and I know it isn\'t easy to push back on them. But you\'ve been doing it, and it\'s made such a difference for us. You talk to me now instead of pulling away or assuming the worst, and that means more to me than you know.',
+        'And we made it through that week-long argument. Honestly, it was one of the hardest weeks for me. Everything felt off, and I hated every day we were stuck in it. But we didn\'t give up. We actually talked and listened, and we figured out what was going on with each other. And now, we came out of it closer than we were before. I understand you better now, and I hope you feel like you understand me better too.',
+        'The best part is how we are now. We\'re open with each other without it turning into an argument, which is so different from before. We can say the hard things and the honest things and still feel safe, and we\'re happier because of it. I never thought we\'d get here, but we did, together.',
+        'I\'m really glad we made it through this whole year. We had the good days that made us laugh until we couldn\'t breathe, and the bad days where we just needed each other to be there. We had the silly moments and the serious ones, and somehow we got through all of them side by side. If I could go back, I wouldn\'t change any of it, not even the rough parts, because every bit of it brought us to where we are now.',
+        'You\'re still my favorite person to joke around with, and you\'re still the one I trust most when things get heavy. You make ordinary days feel better just by being in them. Even the small stuff, like talking about nothing, sending each other random TikToks or reels, or just sitting together without saying much, means a lot to me.',
+        'I know this Christmas might not be perfect, but getting to be yours and yours only is what makes it feel like Christmas to me. I don\'t need anything fancy. I just want you. You\'re my comfort, my happiness, and my safe place, and I feel so lucky that I get to call you mine.',
+        'So here\'s to us, hon. Here\'s to Christmas together, to ending this year the way we did, and to starting the new one side by side. I can\'t wait to see what we get into next year, and I\'m excited to keep growing with you, laughing with you, and loving you through everything. Thank you for being you, for being patient with me, and for choosing me every day.',
+        'Merry Christmas, babe. Happy New Year. I love you so much, forever and always. :)'
+      ],
+      closing: 'Always yours,',
+      signature: 'James'
+    },
     ...[
-      ['2026-12', 'December 2026'],
       ['2027-01', 'January 2027'],
       ['2027-02', 'February 2027'],
       ['2027-03', 'March 2027'],
